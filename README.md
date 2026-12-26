@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="./hanoi.png" width="100%" alt="Hanoi Pixel Art" />
+</p>
 <h1 align="center">Chào bạn, mình là Sơn! 👋</h1>
 
 <p align="center">
